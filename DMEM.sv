@@ -29,7 +29,7 @@ module DMEM(
     );
     
     logic [31:0] RAM[65535:0]; //memory
-    initial $readmemh("imem.mem",RAM); //input program
+    initial $readmemh("testAll.mem",RAM); //input program
     
     always_ff @ (posedge CLK) begin
         if (DMEM_WRITE) begin

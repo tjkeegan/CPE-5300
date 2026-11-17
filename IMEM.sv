@@ -26,7 +26,7 @@ module IMEM(
     );
 
     logic [31:0] RAM[65535:0]; //memory
-    initial $readmemh("imem.mem",RAM); //input program
+    initial $readmemh("testAll.mem",RAM); //input program
     
     assign IMEM_OUT = RAM[IMEM_A[31:2]]; //send out
 
