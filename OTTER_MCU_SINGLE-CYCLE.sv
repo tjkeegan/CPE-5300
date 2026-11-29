@@ -49,6 +49,9 @@ typedef struct packed {
                     alu_srcb_ctrl; //mux control for input to ALU
     logic [3:0]     alu_ctrl; //mux control for ALU operation
     logic           mem_write; //write enable to memory
+    
+    logic pred_taken;           // IF guess taken?
+    logic [31:0] pred_target;    // Where IF guessed
 } preg; //pipelined register
 
 module OTTER_MCU_SINGLE_CYCLE(
@@ -65,6 +68,11 @@ module OTTER_MCU_SINGLE_CYCLE(
     
     logic stall_fet, flush_dec, flush_exec, pc_src, branch_out;
     logic stall_dec = 0;
+    
+    logic pred_taken;
+    logic mispredict;
+    logic [31:0] pred_target;
+    
     logic [31:0] pc_target, pc_4, pc_in, forward_a_out, alu_src_a, alu_src_b;
     
     logic reg_write, mem_write, jump, pc_target_ctrl, branch, branch_ctrl, alu_srca_ctrl, alu_srcb_ctrl;
@@ -110,23 +118,27 @@ module OTTER_MCU_SINGLE_CYCLE(
                 pdec.alu_srcb_ctrl <= 1'b0;
                 pdec.alu_ctrl     <= 3'b000;
                 pdec.mem_write    <= 1'b0;
+                pdec.pred_taken   <= 1'b0;
             end
             
             else begin
                 pdec.pc             <= pfet.pc;
                 pdec.pc_4           <= pfet.pc_4;
                 pdec.instr          <= pfet.instr; 
+                pdec.pred_taken     <= pred_taken;
+                pdec.pred_target    <= pred_target;
+                
             end
             
             if (stall_dec == 1'b1) begin
                 pexec.pc           <= 32'h00000013;
                 pexec.pc_4         <= 32'h00000013;
                 pexec.instr         <= 32'h00000013;
-                pexec.rs1          <= 32'h00000013;
-                pexec.rs2          <= 32'h00000013;
-                pexec.rd           <= 32'h00000013;
-                pexec.rd1          <= 32'h00000013;
-                pexec.rd2          <= 32'h00000013;
+                pexec.rs1          <= '0;
+                pexec.rs2          <= '0;
+                pexec.rd           <= '0;
+                pexec.rd1          <= '0;
+                pexec.rd2          <= '0;
                 pexec.imm_ext      <= 32'h00000013;
                 pexec.forward_a    <= 2'b00;
                 pexec.forward_b    <= 2'b00;
@@ -143,6 +155,7 @@ module OTTER_MCU_SINGLE_CYCLE(
                 pexec.alu_srcb_ctrl <= 1'b0;
                 pexec.alu_ctrl     <= 3'b000;
                 pexec.mem_write    <= 1'b0;
+                pexec.pred_taken    <= 1'b0;
             end
             
             else if (flush_exec == 1'b1) begin
@@ -170,6 +183,7 @@ module OTTER_MCU_SINGLE_CYCLE(
                 pexec.alu_srcb_ctrl <= 1'b0;
                 pexec.alu_ctrl     <= 3'b000;
                 pexec.mem_write    <= 1'b0;
+                pexec.pred_taken    <= 1'b0;
             end
             
             else begin
@@ -195,6 +209,8 @@ module OTTER_MCU_SINGLE_CYCLE(
                 pexec.alu_srcb_ctrl <= alu_srcb_ctrl;
                 pexec.alu_ctrl     <= alu_ctrl;
                 pexec.mem_write    <= mem_write;
+                pexec.pred_taken    <= pdec.pred_taken;
+                pexec.pred_target   <= pdec.pred_target;
             end
             
             pmem.pc_4         <= pexec.pc_4;
@@ -219,11 +235,39 @@ module OTTER_MCU_SINGLE_CYCLE(
         
 //==== Instruction Fetch ===========================================
 
-    TwoMux OTTER_PC_MUX (
-        .SEL(pc_src),
-        .ZERO(pc_4),
-        .ONE(pc_target),
-        .OUT(pc_in));
+    BasePredictor OTTER_T0 (
+        .CLK(CLK),
+        .RST(RESET),
+        .PC_IF(pfet.pc),
+        .PRED_TAKEN(pred_taken),
+        .PRED_TARGET(pred_target),
+        .UPD_EN(pexec.branch | pexec.jump),
+        .UPD_PC(pexec.pc),
+        .UPD_TAKEN(pc_src),
+        .UPD_TARGET(pc_target));
+        
+    // Check guess in EXEC
+    always_comb begin
+        mispredict = 1'b0;
+        if (pexec.pred_taken != pc_src) begin
+            mispredict = 1'b1;  // wrong direction
+        end
+        else if (pc_src && pexec.pred_target != pc_target) begin
+            mispredict = 1'b1;  // right direction, wrong target
+        end
+    end
+    
+    // Pick next PC
+    always_comb begin
+        if (mispredict && pc_src)
+            pc_in = pc_target;
+        else if (mispredict)
+            pc_in = pexec.pc_4;
+        else if (pred_taken)
+            pc_in = pred_target;
+        else
+            pc_in = pc_4;
+    end
 
     PC OTTER_PC (
         .CLK(CLK), 
@@ -324,15 +368,28 @@ module OTTER_MCU_SINGLE_CYCLE(
 
 //==== Memory ======================================================
 
+    logic is_io;
+    logic [31:0] dmem_out;  // data read from DMEM
+    
+    // Addresses 0x11000000 and up are IO devices
+    assign is_io = (pmem.alu_result >= 32'h11000000);
+    
     DMEM OTTER_DMEM(
         .CLK(CLK),
-        .DMEM_WRITE(pmem.mem_write),
+        .DMEM_WRITE(pmem.mem_write & ~is_io),   // only write DMEM for normal addresses
         .DMEM_D(pmem.write_data),
         .DMEM_A(pmem.alu_result),
-        .DMEM_OUT(pmem.mem_data));
+        .DMEM_OUT(dmem_out));
+        
+    TwoMux OTTER_IO_MUX (
+        .SEL(is_io),        // 1 = IO address
+        .ZERO(dmem_out),    // normal memory
+        .ONE(IOBUS_IN),     // switches / IO
+        .OUT(pmem.mem_data));
     
-    assign IOBUS_OUT = pmem.rs2;
+    assign IOBUS_OUT = pmem.write_data;
     assign IOBUS_ADDR = pmem.alu_result;
+    assign IOBUS_WR = pmem.mem_write & is_io;   // write only when storing to IO
 
 //==== Write Back ==================================================
 
@@ -354,8 +411,9 @@ module OTTER_MCU_SINGLE_CYCLE(
         .RS1_EXEC(pexec.rs1),
         .RS2_EXEC(pexec.rs2),
         .RD_EXEC(pexec.rd),
-        .PC_SRC(pc_src),
-        .REG_WRITE_MEM(pexec.reg_src_ctrl[0]),
+        .REG_WRITE_EXEC(pexec.reg_write),
+        .PC_SRC(mispredict),
+        .REG_WRITE_MEM(pmem.reg_write),
         .RD_MEM(pmem.rd),
         .DMEM_READ_EXEC(pexec.reg_src_ctrl[0]),
         .RD_WB(pwb.rd),
