@@ -108,10 +108,10 @@ module TAGETable #(
             // flag as occupied
             occupied[exec_index] <= 1'b1;
         end
-        else if (AGE) begin
+        else if (AGE && (tagetable[exec_index][1:0] > 2'b00) && occupied[exec_index]) begin
             tagetable[exec_index][1:0] <= tagetable[exec_index][1:0] - 2'd1;
         end
-        else if (UPDATE && (tagetable[exec_index][13:5] == exec_tag)) begin
+        else if (UPDATE && (tagetable[exec_index][13:5] == exec_tag) && occupied[exec_index]) begin
             // update prediction saturation counter
             if (TAKEN && (tagetable[exec_index][4:2] != 3'b011)) begin
                 tagetable[exec_index][4:2] <= tagetable[exec_index][4:2] + 3'd1;

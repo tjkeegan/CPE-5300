@@ -45,10 +45,15 @@ module TAGEBranchPredictor(
     logic [`MAX_HISTORY_LENGTH-1:0] GBHR;
     assign FETCH_HISTORY = GBHR;
     
-    logic base_pred, pred1, pred2, pred3, pred4, valid1, valid2, valid3, valid4, mux1, mux2, mux3, allocate1, allocate2, allocate3, allocate4, can_allocate1, can_allocate2, can_allocate3, can_allocate4, update1, update2, update3, update4, age1, age2, age3, age4;
+    logic base_pred, pred1, pred2, pred3, pred4, valid1, valid2, valid3, valid4, mux1, mux2, mux3, allocate1, allocate2, allocate3, allocate4, can_allocate1, can_allocate2, can_allocate3, can_allocate4, update0, update1, update2, update3, update4, age1, age2, age3, age4;
     
     BasePredictor BASE_PREDICTOR (
-        .PC(FETCH_PC),
+        .CLK(CLK),
+        .RESET(RESET),
+        .FETCH_PC(FETCH_PC[13:2]),
+        .EXEC_PC(EXEC_PC[13:2]),
+        .UPDATE(update0),
+        .TAKEN(TAKEN),
         .PRED(base_pred)
         );
     
@@ -126,14 +131,15 @@ module TAGEBranchPredictor(
     
     always_comb begin
         // only train/update table that prediction came from
-        {update1, update2, update3, update4} = '0;
+        {update0, update1, update2, update3, update4} = '0;
         if (UPDATE) begin
             case (EXEC_TABLE_ID)
+                3'd0: update0 = 1'b1;
                 3'd1: update1 = 1'b1;
                 3'd2: update2 = 1'b1;
                 3'd3: update3 = 1'b1;
                 3'd4: update4 = 1'b1;
-                default: {update1, update2, update3, update4} = '0;
+                default: {update0, update1, update2, update3, update4} = '0;
             endcase
         end
     
