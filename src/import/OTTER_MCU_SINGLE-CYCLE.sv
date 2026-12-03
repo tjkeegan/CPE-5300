@@ -49,6 +49,10 @@ typedef struct packed {
                     alu_srcb_ctrl; //mux control for input to ALU
     logic [3:0]     alu_ctrl; //mux control for ALU operation
     logic           mem_write; //write enable to memory
+    // branch prediction
+    logic [15:0] history; // global branch history register (bit length dependent on alpha and number of tables)
+    logic           pred, altpred_diff;
+    logic [2:0]     table_id; // bit length dependent on number of tables
 } preg; //pipelined register
 
 module OTTER_MCU_SINGLE_CYCLE(
@@ -71,6 +75,14 @@ module OTTER_MCU_SINGLE_CYCLE(
     logic [1:0] reg_src_ctrl, forward_a, forward_b;
     logic [2:0] imm_sel;
     logic [3:0] alu_ctrl;
+    
+    // branch prediction registers
+    logic [15:0] fet_history;
+    logic fet_pred, fet_altpred_diff, exec_taken;
+    logic [2:0] fet_table_id;
+    logic fet_is_branch;
+    logic [31:0] fet_branch_imm, fet_branch_target;
+    logic [1:0] pc_sel;
     
     always_ff @ (posedge CLK) begin
         
@@ -110,12 +122,20 @@ module OTTER_MCU_SINGLE_CYCLE(
                 pdec.alu_srcb_ctrl <= 1'b0;
                 pdec.alu_ctrl     <= 3'b000;
                 pdec.mem_write    <= 1'b0;
+                pdec.history       <= '0;
+                pdec.pred          <= '0;
+                pdec.altpred_diff  <= '0;
+                pdec.table_id      <= '0;
             end
             
             else begin
                 pdec.pc             <= pfet.pc;
                 pdec.pc_4           <= pfet.pc_4;
                 pdec.instr          <= pfet.instr; 
+                pdec.history        <= fet_history;
+                pdec.pred           <= fet_pred;
+                pdec.altpred_diff   <= fet_altpred_diff;
+                pdec.table_id       <= fet_table_id;
             end
             
             if (stall_dec == 1'b1) begin
@@ -143,6 +163,10 @@ module OTTER_MCU_SINGLE_CYCLE(
                 pexec.alu_srcb_ctrl <= 1'b0;
                 pexec.alu_ctrl     <= 3'b000;
                 pexec.mem_write    <= 1'b0;
+                pexec.history       <= '0;
+                pexec.pred          <= '0;
+                pexec.altpred_diff  <= '0;
+                pexec.table_id      <= '0;
             end
             
             else if (flush_exec == 1'b1) begin
@@ -170,6 +194,10 @@ module OTTER_MCU_SINGLE_CYCLE(
                 pexec.alu_srcb_ctrl <= 1'b0;
                 pexec.alu_ctrl     <= 3'b000;
                 pexec.mem_write    <= 1'b0;
+                pexec.history       <= '0;
+                pexec.pred          <= '0;
+                pexec.altpred_diff  <= '0;
+                pexec.table_id      <= '0;
             end
             
             else begin
@@ -195,6 +223,10 @@ module OTTER_MCU_SINGLE_CYCLE(
                 pexec.alu_srcb_ctrl <= alu_srcb_ctrl;
                 pexec.alu_ctrl     <= alu_ctrl;
                 pexec.mem_write    <= mem_write;
+                pexec.history       <= pdec.history;
+                pexec.pred          <= pdec.pred;
+                pexec.altpred_diff  <= pdec.altpred_diff;
+                pexec.table_id      <= pdec.table_id;
             end
             
             pmem.pc_4         <= pexec.pc_4;
@@ -219,11 +251,18 @@ module OTTER_MCU_SINGLE_CYCLE(
         
 //==== Instruction Fetch ===========================================
 
-    TwoMux OTTER_PC_MUX (
-        .SEL(pc_src),
-        .ZERO(pc_4),
-        .ONE(pc_target),
+    FourMux OTTER_PC_MUX (
+        .SEL(pc_sel),
+        .ZERO(pc_4),                // normal next instruction
+        .ONE(fet_branch_target),    // predicted branch target
+        .TWO(pexec.pc_4),           // prediction of taken was wrong
+        .THREE(pc_target),          // prediction of not taken was wrong or jump
         .OUT(pc_in));
+        
+    assign pc_sel[1] = pc_src; // determines if redirect/flush is necessary
+    // if redirect/flush necessary: was it jump or was branch taken
+    // if redirect/flush not necessary: is the instr a branch and is the prediction to take
+    assign pc_sel[0] = pc_src ? (pexec.jump | exec_taken) : (fet_is_branch & fet_pred);
 
     PC OTTER_PC (
         .CLK(CLK), 
@@ -238,6 +277,26 @@ module OTTER_MCU_SINGLE_CYCLE(
     IMEM OTTER_IMEM (
         .IMEM_A(pfet.pc), 
         .IMEM_OUT(pfet.instr));
+
+    TAGEBranchPredictor BRANCH_PREDICTOR (
+        .CLK(CLK),
+        .RESET(RESET),
+        .FETCH_PC(pfet.pc),
+        .EXEC_PC(pexec.pc),
+        .UPDATE(pexec.branch),
+        .TAKEN(exec_taken),
+        .CORRECT(pexec.pred == exec_taken),
+        .EXEC_ALTPRED_DIFF(pexec.altpred_diff),
+        .EXEC_TABLE_ID(pexec.table_id),
+        .EXEC_HISTORY(pexec.history),
+        .FETCH_HISTORY(fet_history),
+        .PRED(fet_pred),
+        .ALTPRED_DIFF(fet_altpred_diff),
+        .TABLE_ID(fet_table_id));
+        
+    assign fet_is_branch = (pfet.instr[6:0] == 7'b1100011);
+    assign fet_branch_imm = {{20{pfet.instr[31]}}, pfet.instr[7], pfet.instr[30:25], pfet.instr[11:8], 1'b0};
+    assign fet_branch_target = fet_branch_imm + pfet.pc;
 
 //==== Instruction Decode ===========================================
     
@@ -320,7 +379,8 @@ module OTTER_MCU_SINGLE_CYCLE(
         .IMM(pexec.imm_ext),
         .OUT(pc_target));
         
-    assign pc_src = (pexec.jump | (pexec.branch & (pexec.branch_ctrl ^ branch_out)));
+    assign pc_src = (pexec.jump | (pexec.branch & (pexec.pred ^ exec_taken))); // jump executed or branch prediction was wrong
+    assign exec_taken = pexec.branch_ctrl ^ branch_out;
 
 //==== Memory ======================================================
 
