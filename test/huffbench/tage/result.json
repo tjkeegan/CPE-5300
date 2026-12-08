@@ -1,0 +1,15 @@
+{
+  "workload": "huffbench",
+  "core": "tage",
+  "cycles": 583259,
+  "retired_instructions": 547753,
+  "ipc": "0.939124814",
+  "conditional_branches": 53252,
+  "taken_branches": 33724,
+  "mispredictions": 5681,
+  "misprediction_rate": "0.106681439",
+  "timed_passes": 1,
+  "warmup_passes": 1,
+  "lowered_subword_sites": 23,
+  "image_sha256": "9ae9921ce1c36d1c3b181566b14476b587cf460d0fa8bd7330b5a0fb8e6e97de"
+}

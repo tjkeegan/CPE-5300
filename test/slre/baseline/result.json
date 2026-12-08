@@ -1,0 +1,15 @@
+{
+  "workload": "slre",
+  "core": "baseline",
+  "cycles": 39205,
+  "retired_instructions": 32411,
+  "ipc": "0.826705777",
+  "conditional_branches": 4911,
+  "taken_branches": 1469,
+  "mispredictions": 1469,
+  "misprediction_rate": "0.299124415",
+  "timed_passes": 1,
+  "warmup_passes": 1,
+  "lowered_subword_sites": 45,
+  "image_sha256": "4ac2099ad6105c047adb9d245e9213d4ff4b6573a4f00a9c0a4b98871dc9177c"
+}

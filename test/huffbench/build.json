@@ -1,0 +1,14 @@
+{
+  "timed_passes": 1,
+  "warmup_passes": 1,
+  "upstream_local_scale": 11,
+  "lowered_subword_sites": 23,
+  "expanded_sites_before_link": {
+    "workload": 18,
+    "main": 0,
+    "beebsc": 2,
+    "board": 0,
+    "portable": 12
+  },
+  "image_sha256": "9ae9921ce1c36d1c3b181566b14476b587cf460d0fa8bd7330b5a0fb8e6e97de"
+}

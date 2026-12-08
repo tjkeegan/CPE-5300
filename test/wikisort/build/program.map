@@ -1,0 +1,322 @@
+Archive member included to satisfy reference by file (symbol)
+
+C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libm.a(libm_a-w_sqrt.o)
+                              workload.o (sqrt)
+C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libm.a(libm_a-e_sqrt.o)
+                              C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libm.a(libm_a-w_sqrt.o) (__ieee754_sqrt)
+C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(adddf3.o)
+                              C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libm.a(libm_a-e_sqrt.o) (__adddf3)
+C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(divdf3.o)
+                              C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libm.a(libm_a-w_sqrt.o) (__divdf3)
+C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(ledf2.o)
+                              C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libm.a(libm_a-e_sqrt.o) (__ledf2)
+C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(muldf3.o)
+                              C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libm.a(libm_a-e_sqrt.o) (__muldf3)
+C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(subdf3.o)
+                              C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libm.a(libm_a-e_sqrt.o) (__subdf3)
+C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(unorddf2.o)
+                              C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libm.a(libm_a-w_sqrt.o) (__unorddf2)
+C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(fixdfsi.o)
+                              workload.o (__fixdfsi)
+C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(floatsidf.o)
+                              workload.o (__floatsidf)
+C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(muldi3.o)
+                              beebsc.o (__mulsi3)
+C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(div.o)
+                              workload.o (__divsi3)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 start.o
+ .data          0x00000000        0x0 start.o
+ .bss           0x00000000        0x0 start.o
+ .text          0x00000000        0x0 workload.o
+ .data          0x00000000        0x0 workload.o
+ .bss           0x00000000        0x0 workload.o
+ .text.Min      0x00000000        0xc workload.o
+ .text.Max      0x00000000        0xc workload.o
+ .text.Range_length
+                0x00000000       0x10 workload.o
+ .text.MakeRange
+                0x00000000        0xc workload.o
+ .text.FloorPowerOfTwo
+                0x00000000       0x34 workload.o
+ .text.BlockSwap
+                0x00000000       0x50 workload.o
+ .rodata.max_size
+                0x00000000        0x4 workload.o
+ .text          0x00000000        0x0 main.o
+ .data          0x00000000        0x0 main.o
+ .bss           0x00000000        0x0 main.o
+ .text          0x00000000        0x0 beebsc.o
+ .data          0x00000000        0x0 beebsc.o
+ .bss           0x00000000        0x0 beebsc.o
+ .text.init_heap_beebs
+                0x00000000       0x2c beebsc.o
+ .text.check_heap_beebs
+                0x00000000       0x20 beebsc.o
+ .text.malloc_beebs
+                0x00000000       0x68 beebsc.o
+ .text.calloc_beebs
+                0x00000000       0xb0 beebsc.o
+ .text.realloc_beebs
+                0x00000000       0xd4 beebsc.o
+ .text.free_beebs
+                0x00000000        0x4 beebsc.o
+ .bss.heap_requested
+                0x00000000        0x4 beebsc.o
+ .bss.heap_end  0x00000000        0x4 beebsc.o
+ .bss.heap_ptr  0x00000000        0x4 beebsc.o
+ .text          0x00000000        0x0 board.o
+ .data          0x00000000        0x0 board.o
+ .bss           0x00000000        0x0 board.o
+ .text.abort    0x00000000       0x10 board.o
+ .text.__assert_func
+                0x00000000       0x10 board.o
+ .text          0x00000000        0x0 portable.o
+ .data          0x00000000        0x0 portable.o
+ .bss           0x00000000        0x0 portable.o
+ .text.memset   0x00000000       0x54 portable.o
+ .text.strlen   0x00000000       0x60 portable.o
+ .text.strchr   0x00000000       0x40 portable.o
+ .text.isdigit  0x00000000        0xc portable.o
+ .text.isspace  0x00000000       0x1c portable.o
+ .text.tolower  0x00000000       0x14 portable.o
+ .text.isxdigit
+                0x00000000       0x30 portable.o
+ .data          0x00000000        0x0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libm.a(libm_a-w_sqrt.o)
+ .bss           0x00000000        0x0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libm.a(libm_a-w_sqrt.o)
+ .data          0x00000000        0x0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libm.a(libm_a-e_sqrt.o)
+ .bss           0x00000000        0x0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libm.a(libm_a-e_sqrt.o)
+ .data          0x00000000        0x0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(adddf3.o)
+ .bss           0x00000000        0x0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(adddf3.o)
+ .data          0x00000000        0x0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(divdf3.o)
+ .bss           0x00000000        0x0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(divdf3.o)
+ .data          0x00000000        0x0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(ledf2.o)
+ .bss           0x00000000        0x0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(ledf2.o)
+ .data          0x00000000        0x0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(muldf3.o)
+ .bss           0x00000000        0x0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(muldf3.o)
+ .data          0x00000000        0x0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(subdf3.o)
+ .bss           0x00000000        0x0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(subdf3.o)
+ .data          0x00000000        0x0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(unorddf2.o)
+ .bss           0x00000000        0x0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(unorddf2.o)
+ .data          0x00000000        0x0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(fixdfsi.o)
+ .bss           0x00000000        0x0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(fixdfsi.o)
+ .data          0x00000000        0x0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(floatsidf.o)
+ .bss           0x00000000        0x0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(floatsidf.o)
+ .data          0x00000000        0x0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(muldi3.o)
+ .bss           0x00000000        0x0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(muldi3.o)
+ .data          0x00000000        0x0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(div.o)
+ .bss           0x00000000        0x0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(div.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD start.o
+LOAD workload.o
+LOAD main.o
+LOAD beebsc.o
+LOAD board.o
+LOAD portable.o
+LOAD C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libm.a
+LOAD C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a
+                0x00000000                        . = 0x0
+
+.text           0x00000000     0x4b68
+ *(.text.start)
+ .text.start    0x00000000       0x24 start.o
+                0x00000000                _start
+ *(.text .text.*)
+ .text.TestCompare
+                0x00000024       0x10 workload.o
+                0x00000024                TestCompare
+ .text.TestingAscending
+                0x00000034        0x4 workload.o
+                0x00000034                TestingAscending
+ .text.TestingDescending
+                0x00000038        0x8 workload.o
+                0x00000038                TestingDescending
+ .text.TestingEqual
+                0x00000040        0x8 workload.o
+                0x00000040                TestingEqual
+ .text.TestingRandom
+                0x00000048        0x8 workload.o
+                0x00000048                TestingRandom
+ .text.TestingMostlyDescending
+                0x00000050       0x60 workload.o
+                0x00000050                TestingMostlyDescending
+ .text.TestingMostlyAscending
+                0x000000b0       0x60 workload.o
+                0x000000b0                TestingMostlyAscending
+ .text.TestingJittered
+                0x00000110       0x2c workload.o
+                0x00000110                TestingJittered
+ .text.TestingMostlyEqual
+                0x0000013c       0x34 workload.o
+                0x0000013c                TestingMostlyEqual
+ .text.TestingPathological
+                0x00000170       0x38 workload.o
+                0x00000170                TestingPathological
+ .text.BinaryFirst
+                0x000001a8       0xec workload.o
+                0x000001a8                BinaryFirst
+ .text.BinaryLast
+                0x00000294       0xec workload.o
+                0x00000294                BinaryLast
+ .text.InsertionSort
+                0x00000380      0x128 workload.o
+                0x00000380                InsertionSort
+ .text.Reverse  0x000004a8       0x80 workload.o
+                0x000004a8                Reverse
+ .text.Rotate   0x00000528      0x1a4 workload.o
+                0x00000528                Rotate
+ .text.WikiMerge
+                0x000006cc      0x2c4 workload.o
+                0x000006cc                WikiMerge
+ .text.WikiSort
+                0x00000990     0x1220 workload.o
+                0x00000990                WikiSort
+ .text.benchmark_body.constprop.0
+                0x00001bb0      0x138 workload.o
+ .text.verify_benchmark
+                0x00001ce8       0x98 workload.o
+                0x00001ce8                verify_benchmark
+ .text.initialise_benchmark
+                0x00001d80        0x4 workload.o
+                0x00001d80                initialise_benchmark
+ .text.warm_caches
+                0x00001d84        0x8 workload.o
+                0x00001d84                warm_caches
+ .text.benchmark
+                0x00001d8c        0xc workload.o
+                0x00001d8c                benchmark
+ .text.startup.main
+                0x00001d98       0x5c main.o
+                0x00001d98                main
+ .text.rand_beebs
+                0x00001df4       0x60 beebsc.o
+                0x00001df4                rand_beebs
+ .text.srand_beebs
+                0x00001e54        0xc beebsc.o
+                0x00001e54                srand_beebs
+ .text.initialise_board
+                0x00001e60        0x4 board.o
+                0x00001e60                initialise_board
+ .text.start_trigger
+                0x00001e64       0x10 board.o
+                0x00001e64                start_trigger
+ .text.stop_trigger
+                0x00001e74       0x10 board.o
+                0x00001e74                stop_trigger
+ .text.__errno  0x00001e84        0xc board.o
+                0x00001e84                __errno
+ .text.memcpy   0x00001e90       0x74 portable.o
+                0x00001e90                memcpy
+ .text.memmove  0x00001f04       0xec portable.o
+                0x00001f04                memmove
+ .text.memcmp   0x00001ff0       0x6c portable.o
+                0x00001ff0                memcmp
+ .text.__clzsi2
+                0x0000205c       0x88 portable.o
+                0x0000205c                __clzsi2
+ .text          0x000020e4       0xc0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libm.a(libm_a-w_sqrt.o)
+                0x000020e4                sqrt
+ .text          0x000021a4      0x388 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libm.a(libm_a-e_sqrt.o)
+                0x000021a4                __ieee754_sqrt
+ .text          0x0000252c      0x8d0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(adddf3.o)
+                0x0000252c                __adddf3
+ .text          0x00002dfc      0x908 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(divdf3.o)
+                0x00002dfc                __divdf3
+ .text          0x00003704      0x108 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(ledf2.o)
+                0x00003704                __ledf2
+                0x00003704                __ltdf2
+ .text          0x0000380c      0x7e0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(muldf3.o)
+                0x0000380c                __muldf3
+ .text          0x00003fec      0x910 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(subdf3.o)
+                0x00003fec                __subdf3
+ .text          0x000048fc       0x54 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(unorddf2.o)
+                0x000048fc                __unorddf2
+ .text          0x00004950       0x84 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(fixdfsi.o)
+                0x00004950                __fixdfsi
+ .text          0x000049d4       0xbc C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(floatsidf.o)
+                0x000049d4                __floatsidf
+ .text          0x00004a90       0x24 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(muldi3.o)
+                0x00004a90                __mulsi3
+ .text          0x00004ab4       0xb4 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(div.o)
+                0x00004ab4                __divsi3
+                0x00004abc                __udivsi3
+                0x00004abc                __hidden___udivsi3
+                0x00004b04                __umodsi3
+                0x00004b38                __modsi3
+
+.rodata         0x00004b68      0xcf8
+ *(.rodata .rodata.* .srodata .srodata.*)
+ .rodata        0x00004b68      0xca4 workload.o
+ *fill*         0x0000580c        0x4 
+ .srodata       0x00005810       0x10 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libm.a(libm_a-e_sqrt.o)
+ .rodata        0x00005820       0x40 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(divdf3.o)
+
+.data
+ *(.data .data.* .sdata .sdata.*)
+
+.bss            0x00005860      0xc88
+ *(.bss .bss.* .sbss .sbss.* COMMON)
+ .bss.array1    0x00005860      0xc80 workload.o
+                0x00005860                array1
+ .bss.seed      0x000064e0        0x4 beebsc.o
+ .bss.error_number.0
+                0x000064e4        0x4 board.o
+                0x00000001                        ASSERT ((_start == 0x0), OTTER resets to address zero)
+                0x00000001                        ASSERT ((. <= 0x3bf00), Program overlaps the reserved stack)
+OUTPUT(program.elf elf32-littleriscv)
+
+.riscv.attributes
+                0x00000000       0x1c
+ .riscv.attributes
+                0x00000000       0x1a start.o
+ .riscv.attributes
+                0x0000001a       0x1c workload.o
+ .riscv.attributes
+                0x00000036       0x1c main.o
+ .riscv.attributes
+                0x00000052       0x1c beebsc.o
+ .riscv.attributes
+                0x0000006e       0x1c board.o
+ .riscv.attributes
+                0x0000008a       0x1c portable.o
+ .riscv.attributes
+                0x000000a6       0x1c C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libm.a(libm_a-w_sqrt.o)
+ .riscv.attributes
+                0x000000c2       0x1c C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libm.a(libm_a-e_sqrt.o)
+ .riscv.attributes
+                0x000000de       0x1c C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(adddf3.o)
+ .riscv.attributes
+                0x000000fa       0x1c C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(divdf3.o)
+ .riscv.attributes
+                0x00000116       0x1c C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(ledf2.o)
+ .riscv.attributes
+                0x00000132       0x1c C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(muldf3.o)
+ .riscv.attributes
+                0x0000014e       0x1c C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(subdf3.o)
+ .riscv.attributes
+                0x0000016a       0x1c C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(unorddf2.o)
+ .riscv.attributes
+                0x00000186       0x1c C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(fixdfsi.o)
+ .riscv.attributes
+                0x000001a2       0x1c C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(floatsidf.o)
+ .riscv.attributes
+                0x000001be       0x1a C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(muldi3.o)
+ .riscv.attributes
+                0x000001d8       0x1a C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(div.o)
+
+.comment        0x00000000       0x12
+ .comment       0x00000000       0x12 workload.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012       0x13 main.o
+ .comment       0x00000012       0x13 beebsc.o
+ .comment       0x00000012       0x13 board.o
+ .comment       0x00000012       0x13 portable.o

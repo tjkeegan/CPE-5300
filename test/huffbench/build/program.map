@@ -1,0 +1,171 @@
+Archive member included to satisfy reference by file (symbol)
+
+C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(muldi3.o)
+                              beebsc.o (__mulsi3)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 start.o
+ .data          0x00000000        0x0 start.o
+ .bss           0x00000000        0x0 start.o
+ .text          0x00000000        0x0 workload.o
+ .data          0x00000000        0x0 workload.o
+ .bss           0x00000000        0x0 workload.o
+ .text          0x00000000        0x0 main.o
+ .data          0x00000000        0x0 main.o
+ .bss           0x00000000        0x0 main.o
+ .text          0x00000000        0x0 beebsc.o
+ .data          0x00000000        0x0 beebsc.o
+ .bss           0x00000000        0x0 beebsc.o
+ .text.rand_beebs
+                0x00000000       0x60 beebsc.o
+ .text.srand_beebs
+                0x00000000        0xc beebsc.o
+ .text.check_heap_beebs
+                0x00000000       0x20 beebsc.o
+ .text.calloc_beebs
+                0x00000000       0xb0 beebsc.o
+ .text.realloc_beebs
+                0x00000000       0xd4 beebsc.o
+ .bss.seed      0x00000000        0x4 beebsc.o
+ .text          0x00000000        0x0 board.o
+ .data          0x00000000        0x0 board.o
+ .bss           0x00000000        0x0 board.o
+ .text.abort    0x00000000       0x10 board.o
+ .text.__assert_func
+                0x00000000       0x10 board.o
+ .text.__errno  0x00000000        0xc board.o
+ .bss.error_number.0
+                0x00000000        0x4 board.o
+ .text          0x00000000        0x0 portable.o
+ .data          0x00000000        0x0 portable.o
+ .bss           0x00000000        0x0 portable.o
+ .text.memmove  0x00000000       0xec portable.o
+ .text.strlen   0x00000000       0x60 portable.o
+ .text.strchr   0x00000000       0x40 portable.o
+ .text.isdigit  0x00000000        0xc portable.o
+ .text.isspace  0x00000000       0x1c portable.o
+ .text.tolower  0x00000000       0x14 portable.o
+ .text.isxdigit
+                0x00000000       0x30 portable.o
+ .text.__clzsi2
+                0x00000000       0x88 portable.o
+ .text          0x00000000       0x24 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(muldi3.o)
+ .data          0x00000000        0x0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(muldi3.o)
+ .bss           0x00000000        0x0 C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(muldi3.o)
+ .riscv.attributes
+                0x00000000       0x1a C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a(muldi3.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD start.o
+LOAD workload.o
+LOAD main.o
+LOAD beebsc.o
+LOAD board.o
+LOAD portable.o
+LOAD C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libm.a
+LOAD C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/bin//../riscv32-xilinx-elf/usr/lib/rv32i/ilp32\libgcc.a
+                0x00000000                        . = 0x0
+
+.text           0x00000000      0xf50
+ *(.text.start)
+ .text.start    0x00000000       0x24 start.o
+                0x00000000                _start
+ *(.text .text.*)
+ .text.heap_adjust
+                0x00000024       0xfc workload.o
+ .text.compdecomp
+                0x00000120      0xafc workload.o
+                0x00000120                compdecomp
+ .text.benchmark_body.constprop.0
+                0x00000c1c       0x9c workload.o
+ .text.verify_benchmark
+                0x00000cb8       0x34 workload.o
+                0x00000cb8                verify_benchmark
+ .text.initialise_benchmark
+                0x00000cec        0x4 workload.o
+                0x00000cec                initialise_benchmark
+ .text.warm_caches
+                0x00000cf0        0x8 workload.o
+                0x00000cf0                warm_caches
+ .text.benchmark
+                0x00000cf8        0xc workload.o
+                0x00000cf8                benchmark
+ .text.startup.main
+                0x00000d04       0x5c main.o
+                0x00000d04                main
+ .text.init_heap_beebs
+                0x00000d60       0x2c beebsc.o
+                0x00000d60                init_heap_beebs
+ .text.malloc_beebs
+                0x00000d8c       0x68 beebsc.o
+                0x00000d8c                malloc_beebs
+ .text.free_beebs
+                0x00000df4        0x4 beebsc.o
+                0x00000df4                free_beebs
+ .text.initialise_board
+                0x00000df8        0x4 board.o
+                0x00000df8                initialise_board
+ .text.start_trigger
+                0x00000dfc       0x10 board.o
+                0x00000dfc                start_trigger
+ .text.stop_trigger
+                0x00000e0c       0x10 board.o
+                0x00000e0c                stop_trigger
+ .text.memcpy   0x00000e1c       0x74 portable.o
+                0x00000e1c                memcpy
+ .text.memset   0x00000e90       0x54 portable.o
+                0x00000e90                memset
+ .text.memcmp   0x00000ee4       0x6c portable.o
+                0x00000ee4                memcmp
+
+.rodata         0x00000f50      0x1f4
+ *(.rodata .rodata.* .srodata .srodata.*)
+ .rodata.orig_data
+                0x00000f50      0x1f4 workload.o
+
+.data
+ *(.data .data.* .sdata .sdata.*)
+
+.bss            0x00001150     0x220c
+ *(.bss .bss.* .sbss .sbss.* COMMON)
+ .bss.test_data
+                0x00001150      0x1f4 workload.o
+ *fill*         0x00001344        0xc 
+ .bss.heap      0x00001350     0x2000 workload.o
+ .bss.heap_requested
+                0x00003350        0x4 beebsc.o
+ .bss.heap_end  0x00003354        0x4 beebsc.o
+ .bss.heap_ptr  0x00003358        0x4 beebsc.o
+                0x00000001                        ASSERT ((_start == 0x0), OTTER resets to address zero)
+                0x00000001                        ASSERT ((. <= 0x3bf00), Program overlaps the reserved stack)
+OUTPUT(program.elf elf32-littleriscv)
+
+.riscv.attributes
+                0x00000000       0x1c
+ .riscv.attributes
+                0x00000000       0x1a start.o
+ .riscv.attributes
+                0x0000001a       0x1c workload.o
+ .riscv.attributes
+                0x00000036       0x1c main.o
+ .riscv.attributes
+                0x00000052       0x1c beebsc.o
+ .riscv.attributes
+                0x0000006e       0x1c board.o
+ .riscv.attributes
+                0x0000008a       0x1c portable.o
+
+.comment        0x00000000       0x12
+ .comment       0x00000000       0x12 workload.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012       0x13 main.o
+ .comment       0x00000012       0x13 beebsc.o
+ .comment       0x00000012       0x13 board.o
+ .comment       0x00000012       0x13 portable.o

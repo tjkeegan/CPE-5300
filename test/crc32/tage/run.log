@@ -1,0 +1,21 @@
+
+> C:\Xilinx\Vivado\2024.2\bin\xsim.bat embench --runall
+
+****** xsim v2024.2.2 (64-bit)
+  **** SW Build 6060944 on Thu Mar 06 19:10:01 MST 2025
+  **** IP Build 6050500 on Thu Mar  6 23:33:39 MST 2025
+  **** SharedData Build 6060542 on Thu Mar 06 10:31:07 MST 2025
+  **** Start of session at: Mon Dec  7 15:20:21 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/embench/xsim_script.tcl
+# xsim {embench} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+EMBENCH START
+EMBENCH STOP
+EMBENCH PASS cycles=40001 retired=35884 branches=1026 taken=1023 misses=3
+$finish called at time : 1601030 ns : File "C:/Users/Keega/Projects/GitHub/CPE-5300/test/embench-support/tb_embench.sv" Line 82
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Dec  7 15:20:30 2026...

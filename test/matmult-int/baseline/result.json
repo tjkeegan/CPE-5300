@@ -1,0 +1,15 @@
+{
+  "workload": "matmult-int",
+  "core": "baseline",
+  "cycles": 1025196,
+  "retired_instructions": 704299,
+  "ipc": "0.686989610",
+  "conditional_branches": 201584,
+  "taken_branches": 142837,
+  "mispredictions": 142837,
+  "misprediction_rate": "0.708573101",
+  "timed_passes": 1,
+  "warmup_passes": 1,
+  "lowered_subword_sites": 4,
+  "image_sha256": "e61c16ac44990b1ec5a132560483e8ddf0e1591fbe48fdeb3098948cfb5e498a"
+}

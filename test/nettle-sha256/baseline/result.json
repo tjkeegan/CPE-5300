@@ -1,0 +1,15 @@
+{
+  "workload": "nettle-sha256",
+  "core": "baseline",
+  "cycles": 15518,
+  "retired_instructions": 14657,
+  "ipc": "0.944516046",
+  "conditional_branches": 280,
+  "taken_branches": 255,
+  "mispredictions": 255,
+  "misprediction_rate": "0.910714286",
+  "timed_passes": 1,
+  "warmup_passes": 1,
+  "lowered_subword_sites": 20,
+  "image_sha256": "973ebef12677b29f0fac7ececea591aca368b8ab9557f6e81890ac01f7d64ec0"
+}
