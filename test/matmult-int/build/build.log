@@ -1,0 +1,27 @@
+
+> C:\Xilinx\Vivado\2024.2\gnu\riscv\nt\riscv64-unknown-elf\bin\riscv64-unknown-elf-gcc.exe workload.c -march=rv32i -mabi=ilp32 -mno-relax -msmall-data-limit=0 -O2 -g0 -mstrict-align -ffreestanding -ffunction-sections -fdata-sections -fno-tree-loop-distribute-patterns -ffixed-t3 -ffixed-t4 -ffixed-t5 -ffixed-t6 -fno-math-errno -I ..\..\embench-support\upstream -I ../source -include ..\..\embench-support\portable.h -DGLOBAL_SCALE_FACTOR=1 -DWARMUP_HEAT=1 -S -o workload.s
+
+> C:\Xilinx\Vivado\2024.2\gnu\riscv\nt\riscv64-unknown-elf\bin\riscv64-unknown-elf-gcc.exe workload.s -march=rv32i -mabi=ilp32 -mno-relax -msmall-data-limit=0 -c -o workload.o
+
+> C:\Xilinx\Vivado\2024.2\gnu\riscv\nt\riscv64-unknown-elf\bin\riscv64-unknown-elf-gcc.exe ..\..\embench-support\upstream\main.c -march=rv32i -mabi=ilp32 -mno-relax -msmall-data-limit=0 -O2 -g0 -mstrict-align -ffreestanding -ffunction-sections -fdata-sections -fno-tree-loop-distribute-patterns -ffixed-t3 -ffixed-t4 -ffixed-t5 -ffixed-t6 -fno-math-errno -I ..\..\embench-support\upstream -I ../source -include ..\..\embench-support\portable.h -DGLOBAL_SCALE_FACTOR=1 -DWARMUP_HEAT=1 -S -o main.s
+
+> C:\Xilinx\Vivado\2024.2\gnu\riscv\nt\riscv64-unknown-elf\bin\riscv64-unknown-elf-gcc.exe main.s -march=rv32i -mabi=ilp32 -mno-relax -msmall-data-limit=0 -c -o main.o
+
+> C:\Xilinx\Vivado\2024.2\gnu\riscv\nt\riscv64-unknown-elf\bin\riscv64-unknown-elf-gcc.exe ..\..\embench-support\upstream\beebsc.c -march=rv32i -mabi=ilp32 -mno-relax -msmall-data-limit=0 -O2 -g0 -mstrict-align -ffreestanding -ffunction-sections -fdata-sections -fno-tree-loop-distribute-patterns -ffixed-t3 -ffixed-t4 -ffixed-t5 -ffixed-t6 -fno-math-errno -I ..\..\embench-support\upstream -I ../source -include ..\..\embench-support\portable.h -DGLOBAL_SCALE_FACTOR=1 -DWARMUP_HEAT=1 -S -o beebsc.s
+
+> C:\Xilinx\Vivado\2024.2\gnu\riscv\nt\riscv64-unknown-elf\bin\riscv64-unknown-elf-gcc.exe beebsc.s -march=rv32i -mabi=ilp32 -mno-relax -msmall-data-limit=0 -c -o beebsc.o
+
+> C:\Xilinx\Vivado\2024.2\gnu\riscv\nt\riscv64-unknown-elf\bin\riscv64-unknown-elf-gcc.exe ..\..\embench-support\otter_board.c -march=rv32i -mabi=ilp32 -mno-relax -msmall-data-limit=0 -O2 -g0 -mstrict-align -ffreestanding -ffunction-sections -fdata-sections -fno-tree-loop-distribute-patterns -ffixed-t3 -ffixed-t4 -ffixed-t5 -ffixed-t6 -fno-math-errno -I ..\..\embench-support\upstream -I ../source -include ..\..\embench-support\portable.h -DGLOBAL_SCALE_FACTOR=1 -DWARMUP_HEAT=1 -S -o board.s
+
+> C:\Xilinx\Vivado\2024.2\gnu\riscv\nt\riscv64-unknown-elf\bin\riscv64-unknown-elf-gcc.exe board.s -march=rv32i -mabi=ilp32 -mno-relax -msmall-data-limit=0 -c -o board.o
+
+> C:\Xilinx\Vivado\2024.2\gnu\riscv\nt\riscv64-unknown-elf\bin\riscv64-unknown-elf-gcc.exe ..\..\embench-support\portable.c -march=rv32i -mabi=ilp32 -mno-relax -msmall-data-limit=0 -O2 -g0 -mstrict-align -ffreestanding -ffunction-sections -fdata-sections -fno-tree-loop-distribute-patterns -ffixed-t3 -ffixed-t4 -ffixed-t5 -ffixed-t6 -fno-math-errno -I ..\..\embench-support\upstream -I ../source -include ..\..\embench-support\portable.h -DGLOBAL_SCALE_FACTOR=1 -DWARMUP_HEAT=1 -S -o portable.s
+
+> C:\Xilinx\Vivado\2024.2\gnu\riscv\nt\riscv64-unknown-elf\bin\riscv64-unknown-elf-gcc.exe portable.s -march=rv32i -mabi=ilp32 -mno-relax -msmall-data-limit=0 -c -o portable.o
+
+> C:\Xilinx\Vivado\2024.2\gnu\riscv\nt\riscv64-unknown-elf\bin\riscv64-unknown-elf-gcc.exe ..\..\embench-support\start.S -march=rv32i -mabi=ilp32 -mno-relax -msmall-data-limit=0 -c -o start.o
+
+> C:\Xilinx\Vivado\2024.2\gnu\riscv\nt\riscv64-unknown-elf\bin\riscv64-unknown-elf-gcc.exe start.o workload.o main.o beebsc.o board.o portable.o -march=rv32i -mabi=ilp32 -mno-relax -msmall-data-limit=0 -nostdlib -Wl,--gc-sections,--no-relax,--build-id=none -T ..\..\embench-support\otter.ld -Wl,-Map,program.map -lm -lgcc -o program.elf
+C:/Xilinx/Vivado/2024.2/gnu/riscv/nt/riscv64-unknown-elf/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../libexec/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.3.0/ld.exe: warning: program.elf has a LOAD segment with RWX permissions
+
+> C:\Xilinx\Vivado\2024.2\gnu\riscv\nt\riscv64-unknown-elf\bin\riscv64-unknown-elf-objcopy.exe -O binary program.elf program.bin

@@ -1,0 +1,33 @@
+#-----------------------------------------------------------
+# xsim v2024.2.2 (64-bit)
+# SW Build 6060944 on Thu Mar 06 19:10:01 MST 2025
+# IP Build 6050500 on Thu Mar  6 23:33:39 MST 2025
+# SharedData Build 6060542 on Thu Mar 06 10:31:07 MST 2025
+# Start of session at: Mon Dec  7 15:21:19 2026
+# Process ID         : 28936
+# Current directory  : C:/Users/Keega/Projects/GitHub/CPE-5300/test/nettle-sha256/tage
+# Command line       : xsim.exe -mode tcl -source {xsim.dir/embench/xsim_script.tcl}
+# Log file           : C:/Users/Keega/Projects/GitHub/CPE-5300/test/nettle-sha256/tage/xsim.log
+# Journal file       : C:/Users/Keega/Projects/GitHub/CPE-5300/test/nettle-sha256/tage\xsim.jou
+# Running On         : GraduationPC
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26300
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i7-1255U
+# CPU Frequency      : 2611 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 12
+# Host memory        : 16831 MB
+# Swap memory        : 5905 MB
+# Total Virtual      : 22737 MB
+# Available Virtual  : 6162 MB
+#-----------------------------------------------------------
+source xsim.dir/embench/xsim_script.tcl
+# xsim {embench} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+EMBENCH START
+EMBENCH STOP
+EMBENCH PASS cycles=15042 retired=14657 branches=280 taken=255 misses=17
+$finish called at time : 607230 ns : File "C:/Users/Keega/Projects/GitHub/CPE-5300/test/embench-support/tb_embench.sv" Line 82
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Dec  7 15:21:23 2026...

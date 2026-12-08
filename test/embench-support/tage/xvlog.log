@@ -1,0 +1,32 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/ALU.sv" into library work
+INFO: [VRFC 10-311] analyzing module ALU
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/CU_DCDR.sv" into library work
+INFO: [VRFC 10-311] analyzing module CU_DCDR
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/DMEM.sv" into library work
+INFO: [VRFC 10-311] analyzing module DMEM
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/FourMux.sv" into library work
+INFO: [VRFC 10-311] analyzing module FourMux
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/HazardUnit.sv" into library work
+INFO: [VRFC 10-311] analyzing module HazardUnit
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/IMEM.sv" into library work
+INFO: [VRFC 10-311] analyzing module IMEM
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/ImmediateGenerator.sv" into library work
+INFO: [VRFC 10-311] analyzing module ImmediateGenerator
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/PC.sv" into library work
+INFO: [VRFC 10-311] analyzing module PC
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv" into library work
+INFO: [VRFC 10-311] analyzing module REG_FILE
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/TargetGenerator.sv" into library work
+INFO: [VRFC 10-311] analyzing module TargetGenerator
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/TwoMux.sv" into library work
+INFO: [VRFC 10-311] analyzing module TwoMux
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/OTTER_MCU_SINGLE-CYCLE_TAGE.sv" into library work
+INFO: [VRFC 10-311] analyzing module OTTER_MCU_SINGLE_CYCLE_TAGE
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/BasePredictor.sv" into library work
+INFO: [VRFC 10-311] analyzing module BasePredictor
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/TAGETable.sv" into library work
+INFO: [VRFC 10-311] analyzing module TAGETable
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/TAGEBranchPredictor.sv" into library work
+INFO: [VRFC 10-311] analyzing module TAGEBranchPredictor
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/test/embench-support/tb_embench.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_embench

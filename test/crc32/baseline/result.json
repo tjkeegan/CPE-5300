@@ -1,0 +1,15 @@
+{
+  "workload": "crc32",
+  "core": "baseline",
+  "cycles": 42041,
+  "retired_instructions": 35884,
+  "ipc": "0.853547727",
+  "conditional_branches": 1026,
+  "taken_branches": 1023,
+  "mispredictions": 1023,
+  "misprediction_rate": "0.997076023",
+  "timed_passes": 1,
+  "warmup_passes": 1,
+  "lowered_subword_sites": 0,
+  "image_sha256": "1704813b34edba3c777bb983718e4e9f5deeff5ecebac0f6c195c75ff67e688d"
+}

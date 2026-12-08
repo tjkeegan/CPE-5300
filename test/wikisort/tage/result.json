@@ -1,0 +1,15 @@
+{
+  "workload": "wikisort",
+  "core": "tage",
+  "cycles": 2031431,
+  "retired_instructions": 1844945,
+  "ipc": "0.908199688",
+  "conditional_branches": 112163,
+  "taken_branches": 86863,
+  "mispredictions": 5098,
+  "misprediction_rate": "0.045451709",
+  "timed_passes": 1,
+  "warmup_passes": 1,
+  "lowered_subword_sites": 8,
+  "image_sha256": "7df4940e8714cf81cba55d2c6e7556228f845a4b08f1ccb424f169c40b44de9a"
+}

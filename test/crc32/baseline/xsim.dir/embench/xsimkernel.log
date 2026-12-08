@@ -1,0 +1,7 @@
+Running: xsim.dir/embench/xsimk.exe -runall -simmode gui -wdb embench.wdb -simrunnum 0 -socket 54368
+Design successfully loaded
+Design Loading Memory Usage: 30972 KB (Peak: 30972 KB)
+Design Loading CPU Usage: 889 ms
+Simulation completed
+Simulation Memory Usage: 31480 KB (Peak: 31480 KB)
+Simulation CPU Usage: 2437 ms

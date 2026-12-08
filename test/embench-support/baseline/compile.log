@@ -1,0 +1,57 @@
+
+> C:\Xilinx\Vivado\2024.2\bin\xvlog.bat -sv C:\Users\Keega\Projects\GitHub\CPE-5300\src\import\ALU.sv C:\Users\Keega\Projects\GitHub\CPE-5300\src\import\CU_DCDR.sv C:\Users\Keega\Projects\GitHub\CPE-5300\src\import\DMEM.sv C:\Users\Keega\Projects\GitHub\CPE-5300\src\import\FourMux.sv C:\Users\Keega\Projects\GitHub\CPE-5300\src\import\HazardUnit.sv C:\Users\Keega\Projects\GitHub\CPE-5300\src\import\IMEM.sv C:\Users\Keega\Projects\GitHub\CPE-5300\src\import\ImmediateGenerator.sv C:\Users\Keega\Projects\GitHub\CPE-5300\src\import\PC.sv C:\Users\Keega\Projects\GitHub\CPE-5300\src\import\REG_FILE.sv C:\Users\Keega\Projects\GitHub\CPE-5300\src\import\TargetGenerator.sv C:\Users\Keega\Projects\GitHub\CPE-5300\src\import\TwoMux.sv C:\Users\Keega\Projects\GitHub\CPE-5300\src\import\OTTER_MCU_SINGLE-CYCLE.sv C:\Users\Keega\Projects\GitHub\CPE-5300\test\embench-support\tb_embench.sv
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/ALU.sv" into library work
+INFO: [VRFC 10-311] analyzing module ALU
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/CU_DCDR.sv" into library work
+INFO: [VRFC 10-311] analyzing module CU_DCDR
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/DMEM.sv" into library work
+INFO: [VRFC 10-311] analyzing module DMEM
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/FourMux.sv" into library work
+INFO: [VRFC 10-311] analyzing module FourMux
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/HazardUnit.sv" into library work
+INFO: [VRFC 10-311] analyzing module HazardUnit
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/IMEM.sv" into library work
+INFO: [VRFC 10-311] analyzing module IMEM
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/ImmediateGenerator.sv" into library work
+INFO: [VRFC 10-311] analyzing module ImmediateGenerator
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/PC.sv" into library work
+INFO: [VRFC 10-311] analyzing module PC
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv" into library work
+INFO: [VRFC 10-311] analyzing module REG_FILE
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/TargetGenerator.sv" into library work
+INFO: [VRFC 10-311] analyzing module TargetGenerator
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/TwoMux.sv" into library work
+INFO: [VRFC 10-311] analyzing module TwoMux
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/OTTER_MCU_SINGLE-CYCLE.sv" into library work
+INFO: [VRFC 10-311] analyzing module OTTER_MCU_SINGLE_CYCLE
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/test/embench-support/tb_embench.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_embench
+
+> C:\Xilinx\Vivado\2024.2\bin\xelab.bat tb_embench --snapshot embench --mt 2
+Vivado Simulator v2024.2.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe tb_embench --snapshot embench --mt 2 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 8 differs from formal bit length 32 for port 'THREE' [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/OTTER_MCU_SINGLE-CYCLE.sv:344]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package work.$unit_ALU_sv_3030892885
+Compiling module work.TwoMux
+Compiling module work.PC
+Compiling module work.IMEM
+Compiling module work.REG_FILE
+Compiling module work.CU_DCDR
+Compiling module work.ImmediateGenerator
+Compiling module work.FourMux
+Compiling module work.ALU
+Compiling module work.TargetGenerator
+Compiling module work.DMEM
+Compiling module work.HazardUnit
+Compiling module work.OTTER_MCU_SINGLE_CYCLE
+Compiling module work.tb_embench
+Built simulation snapshot embench

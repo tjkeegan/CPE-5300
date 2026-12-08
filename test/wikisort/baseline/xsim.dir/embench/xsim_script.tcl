@@ -1,0 +1,1 @@
+xsim {embench} -autoloadwcfg -runall

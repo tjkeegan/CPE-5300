@@ -1,0 +1,20 @@
+0.7
+2020.2
+Mar  6 2025
+19:11:35
+C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/ALU.sv,1793381950,systemVerilog,C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/CU_DCDR.sv;C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/DMEM.sv;C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/FourMux.sv;C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/HazardUnit.sv;C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/IMEM.sv;C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/ImmediateGenerator.sv;C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/PC.sv;C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv;C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/TargetGenerator.sv;C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/TwoMux.sv;C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/BasePredictor.sv;C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/OTTER_MCU_SINGLE-CYCLE_TAGE.sv;C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/TAGEBranchPredictor.sv;C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/TAGETable.sv;C:/Users/Keega/Projects/GitHub/CPE-5300/test/embench-support/tb_embench.sv,C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/CU_DCDR.sv,,$unit_ALU_sv_4146795233;ALU,,,,TAGE_OTTER,,,,
+C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/CU_DCDR.sv,1793381950,systemVerilog,,C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/DMEM.sv,,CU_DCDR,,,,TAGE_OTTER,,,,
+C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/DMEM.sv,1793381950,systemVerilog,,C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/FourMux.sv,,DMEM,,,,TAGE_OTTER,,,,
+C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/FourMux.sv,1793381950,systemVerilog,,C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/HazardUnit.sv,,FourMux,,,,TAGE_OTTER,,,,
+C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/HazardUnit.sv,1793934238,systemVerilog,,C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/IMEM.sv,,HazardUnit,,,,TAGE_OTTER,,,,
+C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/IMEM.sv,1793381950,systemVerilog,,C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/ImmediateGenerator.sv,,IMEM,,,,TAGE_OTTER,,,,
+C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/ImmediateGenerator.sv,1793381950,systemVerilog,,C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/PC.sv,,ImmediateGenerator,,,,TAGE_OTTER,,,,
+C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/PC.sv,1793381950,systemVerilog,,C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv,,PC,,,,TAGE_OTTER,,,,
+C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv,1793381950,systemVerilog,,C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/TargetGenerator.sv,,REG_FILE,,,,TAGE_OTTER,,,,
+C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/TargetGenerator.sv,1793381950,systemVerilog,,C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/TwoMux.sv,,TargetGenerator,,,,TAGE_OTTER,,,,
+C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/TwoMux.sv,1793381950,systemVerilog,,C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/OTTER_MCU_SINGLE-CYCLE_TAGE.sv,,TwoMux,,,,TAGE_OTTER,,,,
+C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/BasePredictor.sv,1796167127,systemVerilog,,C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/TAGETable.sv,,BasePredictor,,,,TAGE_OTTER,,,,
+C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/OTTER_MCU_SINGLE-CYCLE_TAGE.sv,1796320080,systemVerilog,,C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/BasePredictor.sv,,OTTER_MCU_SINGLE_CYCLE_TAGE,,,,TAGE_OTTER,,,,
+C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/TAGEBranchPredictor.sv,1796167204,systemVerilog,,C:/Users/Keega/Projects/GitHub/CPE-5300/test/embench-support/tb_embench.sv,,TAGEBranchPredictor,,,,TAGE_OTTER,,,,
+C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/TAGETable.sv,1796165278,systemVerilog,,C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/TAGEBranchPredictor.sv,,TAGETable,,,,TAGE_OTTER,,,,
+C:/Users/Keega/Projects/GitHub/CPE-5300/test/embench-support/tb_embench.sv,1796685505,systemVerilog,,,,tb_embench,,,,TAGE_OTTER,,,,
