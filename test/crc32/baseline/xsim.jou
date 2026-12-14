@@ -3,11 +3,11 @@
 # SW Build 6060944 on Thu Mar 06 19:10:01 MST 2025
 # IP Build 6050500 on Thu Mar  6 23:33:39 MST 2025
 # SharedData Build 6060542 on Thu Mar 06 10:31:07 MST 2025
-# Start of session at: Mon Dec  7 15:20:21 2026
-# Process ID         : 34548
+# Start of session at: Tue Dec  8 11:04:28 2026
+# Process ID         : 23044
 # Current directory  : C:/Users/Keega/Projects/GitHub/CPE-5300/test/crc32/baseline
-# Command line       : xsim.exe -mode tcl -source {xsim.dir/embench/xsim_script.tcl}
-# Log file           : C:/Users/Keega/Projects/GitHub/CPE-5300/test/crc32/baseline/xsim.log
+# Command line       : xsim.exe -nolog -mode tcl -source {xsim.dir/crc32_power/xsim_script.tcl}
+# Log file           : 
 # Journal file       : C:/Users/Keega/Projects/GitHub/CPE-5300/test/crc32/baseline\xsim.jou
 # Running On         : GraduationPC
 # Platform           : Windows Server 2016 or Windows 10
@@ -17,9 +17,11 @@
 # CPU Physical cores : 10
 # CPU Logical cores  : 12
 # Host memory        : 16831 MB
-# Swap memory        : 5905 MB
-# Total Virtual      : 22737 MB
-# Available Virtual  : 6648 MB
+# Swap memory        : 4831 MB
+# Total Virtual      : 21663 MB
+# Available Virtual  : 1645 MB
 #-----------------------------------------------------------
-source xsim.dir/embench/xsim_script.tcl
-run -all
+source xsim.dir/crc32_power/xsim_script.tcl
+source C:/Users/Keega/Projects/GitHub/CPE-5300/test/crc32/baseline/power_capture.tcl
+start_capture
+close_saif; puts "SAIF closed at CRC32 stop"

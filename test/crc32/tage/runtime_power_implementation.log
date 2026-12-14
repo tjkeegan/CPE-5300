@@ -1,0 +1,234 @@
+
+****** Vivado v2024.2.2 (64-bit)
+  **** SW Build 6060944 on Thu Mar 06 19:10:01 MST 2025
+  **** IP Build 6050500 on Thu Mar  6 23:33:39 MST 2025
+  **** SharedData Build 6060542 on Thu Mar 06 10:31:07 MST 2025
+  **** Start of session at: Tue Dec  8 11:10:18 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source {C:\Users\Keega\Projects\GitHub\CPE-5300\test\crc32\baseline\power_impl.tcl}
+# set_param general.maxThreads 4
+# lassign $argv repo core shared directive
+# set suffix ""
+# set synthesis_strategy {}
+# if {$directive ne ""} {
+#     set suffix "runtime_"
+#     lappend synthesis_strategy -directive $directive
+# }
+# set part xc7a35ticpg236-1L
+# set imp [file join $repo src import]
+# set src [file join $repo src new]
+# foreach module {ALU CU_DCDR FourMux HazardUnit ImmediateGenerator PC REG_FILE TargetGenerator TwoMux} {
+#     read_verilog -sv [file join $imp $module.sv]
+# }
+# if {$core eq "tage"} {
+#     foreach module {BasePredictor TAGETable TAGEBranchPredictor} {
+#         read_verilog -sv [file join $src $module.sv]
+#     }
+# }
+# read_verilog -sv measurement_core.sv
+# read_xdc [file join $shared power_clock.xdc]
+# synth_design -top otter_measured -part $part -mode out_of_context -flatten_hierarchy none {*}$synthesis_strategy
+Command: synth_design -top otter_measured -part xc7a35ticpg236-1L -mode out_of_context -flatten_hierarchy none -directive RuntimeOptimized
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Device 21-403] Loading part xc7a35ticpg236-1L
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 14572
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1024.836 ; gain = 466.703
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'otter_measured' [C:/Users/Keega/Projects/GitHub/CPE-5300/test/crc32/tage/measurement_core.sv:60]
+INFO: [Synth 8-6157] synthesizing module 'BUFG' [C:/Xilinx/Vivado/2024.2/scripts/rt/data/unisim_comp.v:2676]
+INFO: [Synth 8-6155] done synthesizing module 'BUFG' (0#1) [C:/Xilinx/Vivado/2024.2/scripts/rt/data/unisim_comp.v:2676]
+INFO: [Synth 8-6157] synthesizing module 'FourMux' [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/FourMux.sv:9]
+INFO: [Synth 8-226] default block is never used [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/FourMux.sv:21]
+INFO: [Synth 8-6155] done synthesizing module 'FourMux' (0#1) [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/FourMux.sv:9]
+INFO: [Synth 8-6157] synthesizing module 'PC' [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/PC.sv:9]
+INFO: [Synth 8-6155] done synthesizing module 'PC' (0#1) [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/PC.sv:9]
+INFO: [Synth 8-6157] synthesizing module 'TAGEBranchPredictor' [C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/TAGEBranchPredictor.sv:25]
+INFO: [Synth 8-6157] synthesizing module 'BasePredictor' [C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/BasePredictor.sv:2]
+INFO: [Synth 8-6155] done synthesizing module 'BasePredictor' (0#1) [C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/BasePredictor.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'TAGETable' [C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/TAGETable.sv:26]
+	Parameter HISTORY_LENGTH bound to: 32'sb00000000000000000000000000000010 
+INFO: [Synth 8-6155] done synthesizing module 'TAGETable' (0#1) [C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/TAGETable.sv:26]
+INFO: [Synth 8-6157] synthesizing module 'TAGETable__parameterized0' [C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/TAGETable.sv:26]
+	Parameter HISTORY_LENGTH bound to: 32'sb00000000000000000000000000000100 
+INFO: [Synth 8-6155] done synthesizing module 'TAGETable__parameterized0' (0#1) [C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/TAGETable.sv:26]
+INFO: [Synth 8-6157] synthesizing module 'TAGETable__parameterized1' [C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/TAGETable.sv:26]
+	Parameter HISTORY_LENGTH bound to: 32'sb00000000000000000000000000001000 
+INFO: [Synth 8-6155] done synthesizing module 'TAGETable__parameterized1' (0#1) [C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/TAGETable.sv:26]
+INFO: [Synth 8-6157] synthesizing module 'TAGETable__parameterized2' [C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/TAGETable.sv:26]
+	Parameter HISTORY_LENGTH bound to: 32'sb00000000000000000000000000010000 
+INFO: [Synth 8-6155] done synthesizing module 'TAGETable__parameterized2' (0#1) [C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/TAGETable.sv:26]
+INFO: [Synth 8-6155] done synthesizing module 'TAGEBranchPredictor' (0#1) [C:/Users/Keega/Projects/GitHub/CPE-5300/src/new/TAGEBranchPredictor.sv:25]
+INFO: [Synth 8-6157] synthesizing module 'REG_FILE' [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:10]
+INFO: [Synth 8-6155] done synthesizing module 'REG_FILE' (0#1) [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:10]
+INFO: [Synth 8-6157] synthesizing module 'CU_DCDR' [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/CU_DCDR.sv:9]
+INFO: [Synth 8-226] default block is never used [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/CU_DCDR.sv:103]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/CU_DCDR.sv:129]
+INFO: [Synth 8-6155] done synthesizing module 'CU_DCDR' (0#1) [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/CU_DCDR.sv:9]
+INFO: [Synth 8-6157] synthesizing module 'ImmediateGenerator' [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/ImmediateGenerator.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'ImmediateGenerator' (0#1) [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/ImmediateGenerator.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'TwoMux' [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/TwoMux.sv:9]
+INFO: [Synth 8-6155] done synthesizing module 'TwoMux' (0#1) [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/TwoMux.sv:9]
+INFO: [Synth 8-6157] synthesizing module 'ALU' [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/ALU.sv:9]
+INFO: [Synth 8-6155] done synthesizing module 'ALU' (0#1) [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/ALU.sv:9]
+INFO: [Synth 8-6157] synthesizing module 'TargetGenerator' [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/TargetGenerator.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'TargetGenerator' (0#1) [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/TargetGenerator.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'HazardUnit' [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/HazardUnit.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'HazardUnit' (0#1) [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/HazardUnit.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'otter_measured' (0#1) [C:/Users/Keega/Projects/GitHub/CPE-5300/test/crc32/tage/measurement_core.sv:60]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[0]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[1]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[2]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[3]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[4]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[5]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[6]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[7]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[8]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[9]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[10]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[11]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[12]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[13]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[14]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[15]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[16]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[17]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[18]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[19]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[20]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[21]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[22]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[23]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[24]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[25]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[26]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[27]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[28]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[29]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[30]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-87] always_comb on 'ram_reg[31]' did not result in combinational logic [C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/REG_FILE.sv:35]
+WARNING: [Synth 8-6014] Unused sequential element pexec_reg[instr] was removed.  [C:/Users/Keega/Projects/GitHub/CPE-5300/test/crc32/tage/measurement_core.sv:99]
+WARNING: [Synth 8-6014] Unused sequential element pexec_reg[imm_sel] was removed.  [C:/Users/Keega/Projects/GitHub/CPE-5300/test/crc32/tage/measurement_core.sv:99]
+WARNING: [Synth 8-6014] Unused sequential element pmem_reg[instr] was removed.  [C:/Users/Keega/Projects/GitHub/CPE-5300/test/crc32/tage/measurement_core.sv:125]
+WARNING: [Synth 8-6014] Unused sequential element pwb_reg[instr] was removed.  [C:/Users/Keega/Projects/GitHub/CPE-5300/test/crc32/tage/measurement_core.sv:133]
+WARNING: [Synth 8-7129] Port RS1_EXEC[4] in module HazardUnit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port RS1_EXEC[3] in module HazardUnit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port RS1_EXEC[2] in module HazardUnit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port RS1_EXEC[1] in module HazardUnit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port RS1_EXEC[0] in module HazardUnit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port RS2_EXEC[4] in module HazardUnit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port RS2_EXEC[3] in module HazardUnit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port RS2_EXEC[2] in module HazardUnit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port RS2_EXEC[1] in module HazardUnit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port RS2_EXEC[0] in module HazardUnit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port RD_WB[4] in module HazardUnit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port RD_WB[3] in module HazardUnit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port RD_WB[2] in module HazardUnit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port RD_WB[1] in module HazardUnit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port RD_WB[0] in module HazardUnit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port REG_WRITE_WB in module HazardUnit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port IR[6] in module ImmediateGenerator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port IR[5] in module ImmediateGenerator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port IR[4] in module ImmediateGenerator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port IR[3] in module ImmediateGenerator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port IR[2] in module ImmediateGenerator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port IR[1] in module ImmediateGenerator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port IR[0] in module ImmediateGenerator is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[31] in module TAGETable__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[30] in module TAGETable__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[29] in module TAGETable__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[28] in module TAGETable__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[27] in module TAGETable__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[26] in module TAGETable__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[25] in module TAGETable__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[24] in module TAGETable__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[23] in module TAGETable__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[22] in module TAGETable__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[1] in module TAGETable__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[0] in module TAGETable__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[31] in module TAGETable__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[30] in module TAGETable__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[29] in module TAGETable__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[28] in module TAGETable__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[27] in module TAGETable__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[26] in module TAGETable__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[25] in module TAGETable__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[24] in module TAGETable__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[23] in module TAGETable__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[22] in module TAGETable__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[1] in module TAGETable__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[0] in module TAGETable__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[31] in module TAGETable__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[30] in module TAGETable__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[29] in module TAGETable__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[28] in module TAGETable__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[27] in module TAGETable__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[26] in module TAGETable__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[25] in module TAGETable__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[24] in module TAGETable__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[23] in module TAGETable__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[22] in module TAGETable__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[1] in module TAGETable__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[0] in module TAGETable__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[31] in module TAGETable__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[30] in module TAGETable__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[29] in module TAGETable__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[28] in module TAGETable__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[27] in module TAGETable__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[26] in module TAGETable__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[25] in module TAGETable__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[24] in module TAGETable__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[23] in module TAGETable__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[22] in module TAGETable__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[1] in module TAGETable__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[0] in module TAGETable__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[31] in module TAGETable__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[30] in module TAGETable__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[29] in module TAGETable__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[28] in module TAGETable__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[27] in module TAGETable__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[26] in module TAGETable__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[25] in module TAGETable__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[24] in module TAGETable__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[23] in module TAGETable__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[22] in module TAGETable__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[1] in module TAGETable__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[0] in module TAGETable__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[31] in module TAGETable__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[30] in module TAGETable__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[29] in module TAGETable__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[28] in module TAGETable__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[27] in module TAGETable__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[26] in module TAGETable__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[25] in module TAGETable__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[24] in module TAGETable__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[23] in module TAGETable__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[22] in module TAGETable__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[1] in module TAGETable__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EXEC_PC[0] in module TAGETable__parameterized0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[31] in module TAGETable is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[30] in module TAGETable is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[29] in module TAGETable is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[28] in module TAGETable is either unconnected or has no load
+WARNING: [Synth 8-7129] Port FETCH_PC[27] in module TAGETable is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:30 ; elapsed = 00:00:33 . Memory (MB): peak = 1788.754 ; gain = 1230.621
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:31 ; elapsed = 00:00:34 . Memory (MB): peak = 1788.754 ; gain = 1230.621
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:31 ; elapsed = 00:00:34 . Memory (MB): peak = 1788.754 ; gain = 1230.621
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.658 . Memory (MB): peak = 1790.645 ; gain = 0.000

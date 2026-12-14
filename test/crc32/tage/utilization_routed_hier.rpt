@@ -1,0 +1,50 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2.2 (win64) Build 6060944 Thu Mar 06 19:10:01 MST 2025
+| Date         : Tue Dec  8 11:14:34 2026
+| Host         : GraduationPC running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file utilization_routed_hier.rpt
+| Design       : otter_measured
+| Device       : xc7a35ticpg236-1L
+| Speed File   : -1L
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++------------------------+---------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+|        Instance        |           Module          | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | DSP Blocks |
++------------------------+---------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+| otter_measured         |                     (top) |      21694 |      19902 |    1792 |    0 | 13919 |      0 |      0 |          0 |
+|   (otter_measured)     |                     (top) |         46 |         46 |       0 |    0 |   527 |      0 |      0 |          0 |
+|   BRANCH_PREDICTOR     |       TAGEBranchPredictor |      20318 |      18526 |    1792 |    0 | 12304 |      0 |      0 |          0 |
+|     (BRANCH_PREDICTOR) |       TAGEBranchPredictor |         18 |         18 |       0 |    0 |    16 |      0 |      0 |          0 |
+|     BASE_PREDICTOR     |             BasePredictor |      11448 |      11448 |       0 |    0 |  8192 |      0 |      0 |          0 |
+|     T1                 |                 TAGETable |       2233 |       1785 |     448 |    0 |  1024 |      0 |      0 |          0 |
+|     T2                 | TAGETable__parameterized0 |       2210 |       1762 |     448 |    0 |  1024 |      0 |      0 |          0 |
+|     T3                 | TAGETable__parameterized1 |       2241 |       1793 |     448 |    0 |  1024 |      0 |      0 |          0 |
+|     T4                 | TAGETable__parameterized2 |       2212 |       1764 |     448 |    0 |  1024 |      0 |      0 |          0 |
+|   OTTER_ALU            |                       ALU |        471 |        471 |       0 |    0 |     0 |      0 |      0 |          0 |
+|   OTTER_ALU_MUXA       |                 TwoMux__1 |         17 |         17 |       0 |    0 |     0 |      0 |      0 |          0 |
+|   OTTER_ALU_MUXB       |                    TwoMux |         16 |         16 |       0 |    0 |     0 |      0 |      0 |          0 |
+|   OTTER_DCDR           |                   CU_DCDR |         21 |         21 |       0 |    0 |     0 |      0 |      0 |          0 |
+|   OTTER_EXTEND         |        ImmediateGenerator |         26 |         26 |       0 |    0 |     0 |      0 |      0 |          0 |
+|   OTTER_FWD_MUXA       |                FourMux__2 |         32 |         32 |       0 |    0 |     0 |      0 |      0 |          0 |
+|   OTTER_FWD_MUXB       |                FourMux__3 |         32 |         32 |       0 |    0 |     0 |      0 |      0 |          0 |
+|   OTTER_HU             |                HazardUnit |         13 |         13 |       0 |    0 |     0 |      0 |      0 |          0 |
+|   OTTER_PC             |                        PC |          1 |          1 |       0 |    0 |    32 |      0 |      0 |          0 |
+|   OTTER_PC_MUX         |                FourMux__1 |         32 |         32 |       0 |    0 |     0 |      0 |      0 |          0 |
+|   OTTER_PC_TARGET_GEN  |           TargetGenerator |         32 |         32 |       0 |    0 |     0 |      0 |      0 |          0 |
+|   OTTER_REG_FILE       |                  REG_FILE |        607 |        607 |       0 |    0 |  1056 |      0 |      0 |          0 |
+|   OTTER_REG_MUX        |                   FourMux |         32 |         32 |       0 |    0 |     0 |      0 |      0 |          0 |
++------------------------+---------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

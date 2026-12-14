@@ -1,0 +1,36 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2.2 (win64) Build 6060944 Thu Mar 06 19:10:01 MST 2025
+| Date         : Tue Dec  8 11:16:20 2026
+| Host         : GraduationPC running 64-bit major release  (build 9200)
+| Command      : report_drc -checks {UTLZ-1 UTLZ-2 UTLZ-3 UTLZ-4 UTLZ-5 UTLZ-6} -file power_fit_drc.rpt
+| Design       : otter_measured
+| Device       : xc7a35ticpg236-1L
+| Speed File   : -1L
+| Design State : ignored
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: checkpoint_power_routed
+      Design limits: <entire design considered>
+
+            Checks: UTLZ-1 UTLZ-2 UTLZ-3 UTLZ-4 UTLZ-5 UTLZ-6
+             Max checks: <unlimited>
+             Checks found: 0
++------+----------+-------------+--------+
+| Rule | Severity | Description | Checks |
++------+----------+-------------+--------+
++------+----------+-------------+--------+
+
+2. REPORT DETAILS
+-----------------
+

@@ -1,0 +1,56 @@
+C:\Xilinx\Vivado\2024.2\bin\xelab.bat tb_power glbl -L unisims_ver -L secureip --snapshot crc32_power -debug typical --mt 2 -log power_elaborate.log
+Vivado Simulator v2024.2.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe tb_power glbl -L unisims_ver -L secureip --snapshot crc32_power -debug typical --mt 2 -log power_elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module unisims_ver.MUXF8
+Compiling module unisims_ver.MUXF7
+Compiling module unisims_ver.LUT5
+Compiling module unisims_ver.LUT6
+Compiling module unisims_ver.x_lut2_mux4
+Compiling module unisims_ver.LUT2
+Compiling module unisims_ver.x_lut3_mux8
+Compiling module unisims_ver.LUT3
+Compiling module unisims_ver.LUT4
+Compiling module unisims_ver.FDSE_default
+Compiling module unisims_ver.FDRE_default
+Compiling module work.BasePredictor
+Compiling module unisims_ver.CARRY4
+Compiling module unisims_ver.RAM128X1D
+Compiling module work.TAGETable
+Compiling module work.TAGETable__parameterized0
+Compiling module work.TAGETable__parameterized1
+Compiling module work.TAGETable__parameterized2
+Compiling module work.TAGEBranchPredictor
+Compiling module work.ALU
+Compiling module work.TwoMux__1
+Compiling module work.TwoMux
+Compiling module work.CU_DCDR
+Compiling module work.ImmediateGenerator
+Compiling module work.FourMux__2
+Compiling module work.FourMux__3
+Compiling module work.HazardUnit
+Compiling module unisims_ver.x_lut1_mux2
+Compiling module unisims_ver.LUT1
+Compiling module work.PC
+Compiling module work.FourMux__1
+Compiling module work.TargetGenerator
+Compiling module unisims_ver.FDRE(IS_C_INVERTED=1'b1)
+Compiling module unisims_ver.latchsre_ldce
+Compiling module unisims_ver.LDCE
+Compiling module work.REG_FILE
+Compiling module work.FourMux
+Compiling module unisims_ver.BUFG
+Compiling module work.otter_measured
+Compiling module work.IMEM
+Compiling module work.DMEM
+Compiling module work.tb_power
+Compiling module work.glbl
+Built simulation snapshot crc32_power

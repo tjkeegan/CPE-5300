@@ -1,0 +1,9 @@
+0.7
+2020.2
+Mar  6 2025
+19:11:35
+C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/DMEM.sv,1793381950,systemVerilog,,C:/Users/Keega/Projects/GitHub/CPE-5300/test/crc32/baseline/power_netlist.v,,DMEM,,,,,,,,
+C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/IMEM.sv,1793381950,systemVerilog,,C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/DMEM.sv,,IMEM,,,,,,,,
+C:/Users/Keega/Projects/GitHub/CPE-5300/test/crc32/baseline/power_netlist.v,1796756373,systemVerilog,,C:/Users/Keega/Projects/GitHub/CPE-5300/test/crc32/baseline/tb_power.sv,,ALU;CU_DCDR;FourMux;FourMux__1;FourMux__2;HazardUnit;ImmediateGenerator;PC;REG_FILE;TargetGenerator;TwoMux;TwoMux__1;TwoMux__2;glbl;otter_measured,,,,,,,,
+C:/Users/Keega/Projects/GitHub/CPE-5300/test/crc32/baseline/tb_power.sv,1796756637,systemVerilog,,C:/Xilinx/Vivado/2024.2/data/verilog/src/glbl.v,,tb_power,,,,,,,,
+C:/Xilinx/Vivado/2024.2/data/verilog/src/glbl.v,1734094861,systemVerilog,,,,,,,,,,,,

@@ -1,0 +1,38 @@
+C:\Xilinx\Vivado\2024.2\bin\xsim.bat crc32_power -nolog -onfinish stop -tclbatch C:/Users/Keega/Projects/GitHub/CPE-5300/test/crc32/baseline/power_capture.tcl
+
+****** xsim v2024.2.2 (64-bit)
+  **** SW Build 6060944 on Thu Mar 06 19:10:01 MST 2025
+  **** IP Build 6050500 on Thu Mar  6 23:33:39 MST 2025
+  **** SharedData Build 6060542 on Thu Mar 06 10:31:07 MST 2025
+  **** Start of session at: Tue Dec  8 11:16:38 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/crc32_power/xsim_script.tcl
+# xsim {crc32_power} -autoloadwcfg -tclbatch {C:/Users/Keega/Projects/GitHub/CPE-5300/test/crc32/baseline/power_capture.tcl} -onfinish stop
+Time resolution is 1 ps
+source C:/Users/Keega/Projects/GitHub/CPE-5300/test/crc32/baseline/power_capture.tcl
+## proc start_capture {} {
+##     open_saif crc32.saif
+##     current_scope /tb_power/uut
+##     set objects [get_objects -r *]
+##     puts "SAIF logging [llength $objects] objects in the core"
+##     if {[llength $objects] == 0} { error "No core objects to record" }
+##     log_saif $objects
+##     current_scope /tb_power
+## }
+## add_condition -name start_crc32 {/tb_power/capture == 1} {start_capture}
+## add_condition -name stop_crc32 {/tb_power/stopped == 1} {close_saif; puts "SAIF closed at CRC32 stop"}
+## run -all
+POWER START cycle=40023 time_ns=800630
+start_capture
+SAIF logging 36016 objects in the core
+POWER STOP cycle=80024 time_ns=1600650
+close_saif; puts "SAIF closed at CRC32 stop"
+SAIF closed at CRC32 stop
+POWER CRC32 PASS
+$finish called at time : 1601130 ns : File "C:/Users/Keega/Projects/GitHub/CPE-5300/test/crc32/baseline/tb_power.sv" Line 52
+run: Time (s): cpu = 00:00:01 ; elapsed = 00:09:41 . Memory (MB): peak = 217.648 ; gain = 0.000
+## exit
+INFO: xsimkernel Simulation Memory Usage: 203156 KB (Peak: 203156 KB), Simulation CPU Usage: 568546 ms
+INFO: [Common 17-206] Exiting xsim at Tue Dec  8 11:26:20 2026...

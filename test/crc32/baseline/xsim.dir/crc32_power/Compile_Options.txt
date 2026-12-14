@@ -1,0 +1,1 @@
+"tb_power" "glbl" -L "unisims_ver" -L "secureip" --snapshot "crc32_power" -debug "typical" --mt "2" -log "power_elaborate.log" 

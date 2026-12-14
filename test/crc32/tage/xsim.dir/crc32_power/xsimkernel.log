@@ -1,0 +1,7 @@
+Running: xsim.dir/crc32_power/xsimk.exe -simmode gui -wdb crc32_power.wdb -simrunnum 0 -socket 60038
+Design successfully loaded
+Design Loading Memory Usage: 185408 KB (Peak: 185408 KB)
+Design Loading CPU Usage: 890 ms
+Simulation completed
+Simulation Memory Usage: 203156 KB (Peak: 203156 KB)
+Simulation CPU Usage: 568546 ms
