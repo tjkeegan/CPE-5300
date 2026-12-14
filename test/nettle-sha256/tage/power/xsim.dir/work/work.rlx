@@ -1,0 +1,9 @@
+0.7
+2020.2
+Mar  6 2025
+19:11:35
+C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/DMEM.sv,1793381950,systemVerilog,,C:/Users/Keega/Projects/GitHub/CPE-5300/test/crc32/tage/power_netlist.v,,DMEM,,,,,,,,
+C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/IMEM.sv,1793381950,systemVerilog,,C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/DMEM.sv,,IMEM,,,,,,,,
+C:/Users/Keega/Projects/GitHub/CPE-5300/test/crc32/tage/power_netlist.v,1796757291,systemVerilog,,C:/Users/Keega/Projects/GitHub/CPE-5300/test/nettle-sha256/tb_workload_power.sv,,ALU;BasePredictor;CU_DCDR;FourMux;FourMux__1;FourMux__2;FourMux__3;HazardUnit;ImmediateGenerator;PC;REG_FILE;TAGEBranchPredictor;TAGETable;TAGETable__parameterized0;TAGETable__parameterized1;TAGETable__parameterized2;TargetGenerator;TwoMux;TwoMux__1;glbl;otter_measured,,,,,,,,
+C:/Users/Keega/Projects/GitHub/CPE-5300/test/nettle-sha256/tb_workload_power.sv,1797218836,systemVerilog,,C:/Xilinx/Vivado/2024.2/data/verilog/src/glbl.v,,tb_power,,,,,,,,
+C:/Xilinx/Vivado/2024.2/data/verilog/src/glbl.v,1734094861,systemVerilog,,,,,,,,,,,,

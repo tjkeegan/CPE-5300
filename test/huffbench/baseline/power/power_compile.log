@@ -1,0 +1,24 @@
+C:\Xilinx\Vivado\2024.2\bin\xvlog.bat -sv C:\Users\Keega\Projects\GitHub\CPE-5300\src\import\IMEM.sv C:\Users\Keega\Projects\GitHub\CPE-5300\src\import\DMEM.sv C:\Users\Keega\Projects\GitHub\CPE-5300\test\crc32\baseline\power_netlist.v C:\Users\Keega\Projects\GitHub\CPE-5300\test\nettle-sha256\tb_workload_power.sv C:\Xilinx\Vivado\2024.2\data\verilog\src\glbl.v -log xvlog_power.log
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/IMEM.sv" into library work
+INFO: [VRFC 10-311] analyzing module IMEM
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/src/import/DMEM.sv" into library work
+INFO: [VRFC 10-311] analyzing module DMEM
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/test/crc32/baseline/power_netlist.v" into library work
+INFO: [VRFC 10-311] analyzing module ALU
+INFO: [VRFC 10-311] analyzing module CU_DCDR
+INFO: [VRFC 10-311] analyzing module FourMux
+INFO: [VRFC 10-311] analyzing module FourMux__1
+INFO: [VRFC 10-311] analyzing module FourMux__2
+INFO: [VRFC 10-311] analyzing module HazardUnit
+INFO: [VRFC 10-311] analyzing module ImmediateGenerator
+INFO: [VRFC 10-311] analyzing module PC
+INFO: [VRFC 10-311] analyzing module REG_FILE
+INFO: [VRFC 10-311] analyzing module TargetGenerator
+INFO: [VRFC 10-311] analyzing module TwoMux
+INFO: [VRFC 10-311] analyzing module TwoMux__1
+INFO: [VRFC 10-311] analyzing module TwoMux__2
+INFO: [VRFC 10-311] analyzing module otter_measured
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Keega/Projects/GitHub/CPE-5300/test/nettle-sha256/tb_workload_power.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_power
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Xilinx/Vivado/2024.2/data/verilog/src/glbl.v" into library work

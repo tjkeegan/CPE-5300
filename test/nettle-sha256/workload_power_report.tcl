@@ -1,0 +1,6 @@
+set_param general.maxThreads 4
+lassign $argv checkpoint
+open_checkpoint $checkpoint
+set_operating_conditions -ambient_temp 25 -process typical
+read_saif -strip_path tb_power/uut -out_file saif_import.rpt embench_power.saif
+report_power -hier all -hierarchical_depth 6 -file power.rpt
